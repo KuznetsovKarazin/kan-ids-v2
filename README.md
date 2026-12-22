@@ -1764,16 +1764,16 @@ are the next step.
 
 ## Credits & citation
 
-- LUT quantisation framework: [`lut-kan`](https://github.com/KuznetsovKarazin/lut-kan) (O. Kuznetsov) — see also arXiv:2601.03332 and arXiv:2601.08044.
+- LUT quantisation framework: [`lut-kan`](https://github.com/KuznetsovKarazin/lut-kan) (O. Kuznetsov) — see the [segment-wise method](https://doi.org/10.1007/s00521-026-12683-y) and [DoS deployment study](https://doi.org/10.1109/JIOT.2026.3744837). Preprints: [arXiv:2601.03332](https://arxiv.org/abs/2601.03332) and [arXiv:2601.08044](https://arxiv.org/abs/2601.08044).
 - Baseline pipeline, preprocessing and reference models: [`iot-audit`](https://github.com/emanuelepiodebernardis/iot-audit).
 - Dataset: TON_IoT, Moustafa et al., UNSW Canberra (CC BY 4.0).
 
-If you use this work, please cite:
+For the baseline pipeline, please cite the following article.
 
 > De Bernardis, E.P.; Kuznetsov, O.; Arnesano, M.; Zhansaya, P.; Sydykova, M.
 > *Lightweight Machine Learning Intrusion Detection for IoT/IIoT Networks:
 > Quantisation Strategies and Physical Deployment on Resource-Constrained
-> Microcontrollers.* Electronics 2026, 15, 2869.
+> Microcontrollers.* [Electronics 2026, 15, 2869](https://doi.org/10.3390/electronics15132869).
 
 License: MIT (see `LICENSE`).
 
